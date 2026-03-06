@@ -1,0 +1,1 @@
+export const abuseData = ["shit", "nigger", "fuck"];

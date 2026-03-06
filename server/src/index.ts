@@ -1,6 +1,7 @@
 import express from "express";
 import { createServer } from "node:http";
 import { Server } from 'socket.io';
+import { abuseData } from "./data/abuseData.js";
 
 const app = express();
 const httpServer = createServer(app);
