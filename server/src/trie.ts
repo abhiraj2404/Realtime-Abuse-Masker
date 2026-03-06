@@ -31,6 +31,6 @@ export class Trie{
             if(!node.children[char]) return false;
             node = node.children[char];
         }
-        return true;
+        return node.endOfWord;
     }
 }
